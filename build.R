@@ -20,7 +20,7 @@ if (!file.exists(data_file)) {
 
 dir.create("docs", showWarnings = FALSE)
 rmarkdown::render(
-  "report.Rmd",
+  "stat796-gradproject-aidan.Rmd",
   output_format = "html_document",
   output_file = "index.html",
   output_dir = "docs"
