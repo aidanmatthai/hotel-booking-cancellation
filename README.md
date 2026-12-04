@@ -18,4 +18,4 @@ install.packages(c(
 source("build.R")
 ```
 
-The build script retrieves the Hotel Booking Demand data from [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-02-11) and renders [the R Markdown source](report.Rmd) to `docs/index.html`.
+The build script retrieves the Hotel Booking Demand data from [TidyTuesday](https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-02-11) and renders [the R Markdown source](stat796-gradproject-aidan.Rmd) to `docs/index.html`.
