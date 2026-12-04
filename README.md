@@ -4,7 +4,7 @@
 
 Can hotels use information they already have at booking to identify reservations likely to cancel? I analyzed booking records from a city hotel and a resort hotel in Portugal and tested the models on later bookings. The best-performing model flagged about 9 in 10 cancellations, and just over half of the reservations it flagged actually canceled. Hotels could utilize low-cost automated confirmation reminders to give guests a chance to cancel sooner and staff more time to resell rooms.
 
-[Read the full rendered report](https://aidanmatthai.github.io/hotel-booking-cancellations/)
+[Read the full rendered report](https://aidanmatthai.github.io/hotel-booking-cancellation/)
 
 ## Reproduce the report
 
